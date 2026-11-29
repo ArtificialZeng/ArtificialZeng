@@ -23,6 +23,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 方向 | 项目 | 成果与亮点 |
 | --- | --- | --- |
 | **bootstrap-rsi** | [bootstrap-rsi](https://github.com/ArtificialZeng/bootstrap-rsi) | **AI直接改权重**，自主改权重，无需训练 |
+| **AI-Infra** | [AI-Infra](https://github.com/ArtificialZeng/AI-Infra/tree/main) | **AI Infra**，GPU/TPU/NPU优化（Nvidia、Google、Ascend) |
 | **AI4Math** | [AI Has Taste](https://github.com/ArtificialZeng/AI-Has-Taste) | **453 篇研究手稿**，涵盖证明、反例、部分结果与 AI 提出的猜想；探索从生成答案到选择研究方向。 |
 | **Riemann-hypothesis-Auditing** | [Riemann-hypothesis-Auditing](https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing) | **Riemann-hypothesis-Auditing黎曼猜想站台**； |
 | **AI4Physics** | [PROMETHEUS](https://github.com/ArtificialZeng/PROMETHEUS-10) | **100 篇物理研究手稿**，结合证明搜索、反例构造与受控计算，提供可检查的代码。 |
