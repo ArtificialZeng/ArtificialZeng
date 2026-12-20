@@ -39,6 +39,9 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | **Nature Water submission** | [Nature-Water-submission](https://github.com/ArtificialZeng/Nature-Water-submission) | **水科学研究（计算分析方向），Nature Water预印本投稿** |
 | **AI感觉** | [ai-can-feel](https://github.com/ArtificialZeng/ai-can-feel) | **AI感觉**； |
 | **AI破解甲骨文+考释** | [ai-deciphers-oracle-bone](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone) | **AI破解甲骨文+考释**； |
+| **AI地震研究** | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | **地震研究**； |
+| **AI天文学研究** | [QuakeRevisions](https://github.com/ArtificialZeng/FlybyClocks) | **天文及小行星研究**； |
+
 
 
 
