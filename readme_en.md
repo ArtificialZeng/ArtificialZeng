@@ -1,15 +1,15 @@
-### Hi there 👋 I'm Shawn. Currently working as a LLM practitioner.  
+### Hi there 👋 I’m Shawn Zeng, an LLM practitioner.
 Contributed to projects spanning **Large Language Models (LLMs), Embodied AI and Robotics, AI Inference and Deployment, and Developer Tools**, with varying levels of involvement across projects. **WeChat** ![](https://img.shields.io/badge/WeChat-07C160?style=for-the-badge&logo=wechat&logoColor=white)：ArtificialZeng  <img src="https://github.com/ArtificialZeng/ArtificialZeng/blob/main/logo_file/csdn_logo.png" width="100" height="40"> Ranked among the **Top 70 Bloggers Platform-Wide**, with over **10 million cumulative views** across technical blogs, including [Embodied Robotics – Zeng Xiaojian](https://blog.csdn.net/sinat_37574187) and [Reinforcement Learning – Zeng Xiaojian 2](https://blog.csdn.net/weixin_39756314?spm=1000.2115.3001.5343). Other CSDN accounts include 强化学习曾小健, 强化学习曾小健2, 强化学习曾小健3, 我是曾小健机器人具身, and 曾小健(金融号). **GitHub:** Contributed to open-source projects with a combined total of over **1 million stars**.
 
 <div align="center">
 
 # ArtificialZeng
 
-**AI for discovery. Evidence for every result.**
+**AI-assisted research and reproducible experiments**
 
 AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
-[简体中文](README.md) · [English](readme_en.md) · [Google Scholar](https://scholar.google.com/citations?user=uukwLqsAAAAJ&hl=en)
+[简体中文](README.zh-CN.md) · [English](README.md) · [Google Scholar](https://scholar.google.com/citations?user=uukwLqsAAAAJ&hl=en)
 
 </div>
 
@@ -17,13 +17,65 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ## 🔬 AI4Science
 
-Exploring AI-driven discovery, verification and reproducibility across mathematics, physics and historical cryptanalysis.
+### Public data studies
 
-| Area | Project | Research highlights |
+Start with a result below. Each project links its data, checks and limitations. The 13 studies are grouped into five repositories.
+
+| Field and project | Finding | Read a study |
 | --- | --- | --- |
-| **AI4Math** | [AI Has Taste](https://github.com/ArtificialZeng/AI-Has-Taste) | **453 research manuscripts** spanning proofs, disproofs, partial results and AI-proposed conjectures; from answer generation to research-agenda generation. |
-| **AI4Physics** | [PROMETHEUS-10](https://github.com/ArtificialZeng/PROMETHEUS-10) | **10 physics research manuscripts** combining proof search, counterexample construction and controlled computation, with inspectable code. |
-| **Historical ciphers** | [History Unlocked AI](https://github.com/ArtificialZeng/history-unlocked-ai) | **11 research entries**; HC615 is officially catalogued as Solved and credited to Zijian Zeng; the latest HC1679 partial reading includes reproducibility checks. |
+| **AI evaluation**<br>[AI-Benchmark-Audits](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/README.md) | Inspect returned an attachment set matching neither GDPval release for **12 of 220 tasks**. | [Version drift](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/MovingInputs/README.md) · [Audio cuts](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/At32MiB/README.md) · [Office files](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/Byte07/README.md) |
+| **AI and work**<br>[AI-Work-Observatory](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/README.md) | A revised occupational exposure measure moved software developers **from 73rd to fourth** for the same usage period. | [Rankings](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/SameData/README.md) · [Task shares](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/OneTask/README.md) · [Labels](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/TaskLabels/README.md) · [Persistence](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/Coverage/README.md) |
+| **Climate and energy**<br>[Climate-Energy-Observatory](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/README.md) | Global power emissions intensity fell year over year for **40 months**. Total emissions rose in seven of the final ten. | [Electricity](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/PowerShift/README.md) · [Methane](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MethaneReturn/README.md) · [Sea ice](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/IceWindows/README.md) · [Heat](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/HeatCheck/README.md) |
+| **Research integrity**<br>[Research-Integrity-Observatory](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/README.md) | Of **327** paper and notice pairs added to the tracked export the following year, Europe PMC had already indexed **321** notices by year-end. | [Timeline and 25 citations](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/studies/RetractionGap/README.md) |
+| **Satellite orbits**<br>[StarlinkDescent](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.md) | Of 414 Starlink satellites that descended through 400 km, **277** had spent fewer than five years in orbit. | [PDF](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/report.pdf) · [606 crossings](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/results/crossings.csv) |
+
+### Research by field
+
+The individual repositories document the status of each manuscript and the scope of any verification.
+
+#### AI systems and behavior
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| Weight updates | [bootstrap-rsi](https://github.com/ArtificialZeng/bootstrap-rsi) | Tests the limits of training-free weight rewriting on dense and mixture-of-experts models. |
+| Infrastructure | [AI-Infra](https://github.com/ArtificialZeng/AI-Infra) | GPU, TPU and NPU optimization across hardware platforms. |
+| Model behavior | [ai-can-feel](https://github.com/ArtificialZeng/ai-can-feel) | Experiments on AI and affect. |
+
+#### Mathematics, physics and computing
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| Mathematics | [AI Has Taste](https://github.com/ArtificialZeng/AI-Has-Taste) | The archive lists **461 manuscripts** including proofs, counterexamples, partial results and conjectures. |
+| Research questions | [The-Next-Riemann](https://github.com/ArtificialZeng/The-Next-Riemann) | Studies questions proposed by AI systems and how to evaluate them. |
+| Formal verification | [4D-topological-Poincare-lean](https://github.com/ArtificialZeng/4D-topological-Poincare-lean) | A Lean 4 formalization of Freedman’s four-dimensional topological Poincaré theorem. |
+| Proof review | [Riemann-hypothesis-Auditing](https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing) | Examination of proposed arguments about the Riemann hypothesis. |
+| Physics | [PROMETHEUS](https://github.com/ArtificialZeng/PROMETHEUS) | **96 indexed studies** and **99 preserved PDFs**, including three historical versions. |
+| Computer science | [Theoretical-Computer-Science](https://github.com/ArtificialZeng/Theoretical-Computer-Science) | Research in theoretical computer science. |
+| Operations research | [Operations-Research](https://github.com/ArtificialZeng/Operations-Research) | Optimization and operations research. |
+
+#### Life, physical and Earth sciences
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| Biology | [AI-Biology-Lab](https://github.com/ArtificialZeng/AI-Biology-Lab) | An archive of computational and mathematical biology studies. |
+| Chemistry | [AI4Chemistry](https://github.com/ArtificialZeng/AI4Chemistry) | AI-assisted chemistry research. |
+| Earthquakes | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | How USGS PAGER loss estimates change in the first seven days. |
+| Astronomy | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | Observation, close approach and publication dates for near-Earth objects. |
+
+#### Historical sources
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| Historical records | [History Unlocked AI](https://github.com/ArtificialZeng/history-unlocked-ai) | Historical documents and reproducibility records. |
+| Oracle bones | [ai-deciphers-oracle-bone](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone) | Studies of oracle-bone inscriptions and proposed readings. |
+
+#### Manuscript projects
+
+| Area | Project | Focus |
+| --- | --- | --- |
+| Methods | [Nature-Methods-submission](https://github.com/ArtificialZeng/Nature-Methods-submission) | Computational methods manuscript. |
+| Energy | [Nature-Energy-submission](https://github.com/ArtificialZeng/Nature-Energy-submission) | Energy research manuscript project. |
+| Water | [Nature-Water-submission](https://github.com/ArtificialZeng/Nature-Water-submission) | Water research manuscript project. |
 
 **Media coverage · AI4Math**  
 [腾讯新闻 · 中文报道](https://news.qq.com/rain/a/20260929A05IPE00?id=20260929A05IPE00&path=a&app=news&suid=&redirect_pc=1) · [KuCoin · English coverage](https://www.kucoin.com/news/flash/ai-system-produces-453-math-research-manuscripts-including-6-ai-proposed-conjectures?lang=en_US)
