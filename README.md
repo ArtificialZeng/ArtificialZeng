@@ -41,7 +41,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | **AI破解甲骨文+考释** | [ai-deciphers-oracle-bone](https://github.com/ArtificialZeng/ai-deciphers-oracle-bone) | **AI破解甲骨文+考释**； |
 | **AI地震研究** | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | **地震研究**； |
 | **AI天文学研究** | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | **天文及小行星研究**； |
-
+| **AIStarlink** | [StarlinkDescent](https://github.com/ArtificialZeng/StarlinkDescent) | **AI探索宇航StarlinkDescent**； |
 
 
 
