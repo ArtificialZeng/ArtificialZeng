@@ -19,15 +19,35 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ### 公开数据研究
 
-从下表进入各项结果，查看数据、复算过程和适用边界。14 项专题分属 5 个仓库。
+**8 个学科，31 个研究专题** · 点击学科进入合集，点击专题查看数据、方法与局限。部分专题从不同角度复核同一资料。
 
-| 方向与项目 | 主要发现 | 直接阅读 |
+#### 人口与环境
+
+| 学科 | 代表性发现 | 研究专题 |
 | --- | --- | --- |
-| **AI 评测**<br>[AI-Benchmark-Audits](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/README.zh-CN.md) | Inspect 按旧表取文件时，**220 道题中有 12 道**的附件组合与两版均不一致。 | [版本漂移](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/MovingInputs/README.zh-CN.md) · [音轨截断](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/At32MiB/README.zh-CN.md) · [Office 文件](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/Byte07/README.zh-CN.md) |
-| **AI 与工作**<br>[AI-Work-Observatory](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/README.zh-CN.md) | 同一使用期中，软件开发者的职业暴露度排名由**第 73 位升至第 4 位**。 | [排名](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/SameData/README.zh-CN.md) · [任务份额](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/OneTask/README.zh-CN.md) · [标签](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/TaskLabels/README.zh-CN.md) · [持续性](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/Coverage/README.zh-CN.md) |
-| **气候与能源**<br>[Climate-Energy-Observatory](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/README.zh-CN.md) | 全球发电排放强度连续 **40 个月**同比下降，其中 27 个月总排放同比上升。 | [电力](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/PowerShift/README.zh-CN.md) · [甲烷](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MethaneReturn/README.zh-CN.md) · [甲烷预警](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MethaneSignals/README.zh-CN.md) · [海冰](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/IceWindows/README.zh-CN.md) · [高温](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/HeatCheck/README.zh-CN.md) |
-| **科研诚信**<br>[Research-Integrity-Observatory](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/README.zh-CN.md) | 跟踪文件中次年才出现的 **327** 对记录里，Europe PMC 已于上年底前收录 **321** 份通知。 | [时间线与 25 条引用](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/studies/RetractionGap/README.zh-CN.md) |
-| **卫星轨道**<br>[StarlinkDescent](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.zh-CN.md) | 414 颗向下穿过 400 公里线的星链卫星中，**277 颗**升空未满五年。 | [PDF](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/report.zh-CN.pdf) · [606 条记录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/results/crossings.csv) |
+| [人口学](https://github.com/ArtificialZeng/Population-Observatory/blob/main/README.zh-CN.md) · **4** | 有多少儿童生活在儿童人数低于五年前的地区？按年中估计计算，更换人口数据版本后，该比例首次过半的年份从 **2012 年移至 2021 年**。 | [儿童人口与版本修订](https://github.com/ArtificialZeng/Population-Observatory/blob/main/studies/NineYears/README.zh-CN.md) · [儿童人口与地区差异](https://github.com/ArtificialZeng/Population-Observatory/blob/main/studies/ChildShift/README.zh-CN.md) · [出生人数修订](https://github.com/ArtificialZeng/Population-Observatory/blob/main/studies/BirthRevisions/README.zh-CN.md) · [高龄与幼儿死亡人数](https://github.com/ArtificialZeng/Population-Observatory/blob/main/studies/AgeCrossing/README.zh-CN.md) |
+| [气候、海洋与能源](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/README.zh-CN.md) · **13** | 按两种方式读取同一份 2026 年工作簿，2023 至 2024 年有 **7 个经济体与年份组合**得出相反方向。 | **碳核算**　[同版碳收支](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/BalanceCheck/README.zh-CN.md) · [方向复核](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/OriginTest/README.zh-CN.md) · [燃料用量复算](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/FuelTrace/README.zh-CN.md) · [隐含碳修订](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/CarbonRevisions/README.zh-CN.md)<br>**能源**　[电力修订](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/PowerShift/README.zh-CN.md) · [风光与水电](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/HydroLine/README.zh-CN.md) · [甲烷预警](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MethaneSignals/README.zh-CN.md) · [重复观测](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MethaneReturn/README.zh-CN.md)<br>**海洋与气候**　[海温比较](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/OceanSeasons/README.zh-CN.md) · [珊瑚礁热压力](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/ReefShift/README.zh-CN.md) · [港口潮位](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/TideCalendar/README.zh-CN.md) · [海冰](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/IceWindows/README.zh-CN.md) · [高温](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/HeatCheck/README.zh-CN.md) |
+
+#### AI 评测与工作
+
+| 学科 | 代表性发现 | 研究专题 |
+| --- | --- | --- |
+| [AI 评测](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/README.zh-CN.md) · **4** | MMMLU 的 14 份语言文件共 196,588 行，**244 行**的标注答案与另一选项文字完全相同。仅凭重复无法推断分数变化。 | [MMMLU 选项](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/ChoiceAudit/README.zh-CN.md) · [版本差异](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/MovingInputs/README.zh-CN.md) · [音轨截断](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/At32MiB/README.zh-CN.md) · [Office 文件](https://github.com/ArtificialZeng/AI-Benchmark-Audits/blob/main/studies/Byte07/README.zh-CN.md) |
+| [AI 与工作](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/README.zh-CN.md) · **5** | 2026 年 6 月，信息检索在 Claude.ai 公布的 120 个地区中有 **119 个**排第一，含并列。全球表中该任务占 **5.82%**。 | [各地检索任务](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/SearchWave/README.zh-CN.md) · [职业排名](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/SameData/README.zh-CN.md) · [任务占比](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/OneTask/README.zh-CN.md) · [职业标签](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/TaskLabels/README.zh-CN.md) · [持续覆盖](https://github.com/ArtificialZeng/AI-Work-Observatory/blob/main/studies/Coverage/README.zh-CN.md) |
+
+#### 航天与天文
+
+| 学科 | 代表性发现 | 研究专题 |
+| --- | --- | --- |
+| [天文学](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.zh-CN.md) · **1** | 半径查表值与旧公式质量的相对误差在 10% 内的有 **50/50**。对照同一批行星的后续论文数值，只剩 **5/50**。 | [系外行星质量](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/PlanetReplay/README.zh-CN.md) |
+| [卫星与再入](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.zh-CN.md) · **2** | 固定 53 个日期，以后期快照的 136 条载荷记录为参照，同日快照按编号和日期匹配 **4 条**，七天后匹配 **134 条**。快照时刻不一。 | [穿越 400 公里](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.zh-CN.md) · [再入目录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/ReturnLedger/README.zh-CN.md)<br>[PDF](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/report.zh-CN.pdf) · [606 条记录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/results/crossings.csv) |
+
+#### 人道援助与科研诚信
+
+| 学科 | 代表性发现 | 研究专题 |
+| --- | --- | --- |
+| [人道援助](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/README.zh-CN.md) · **1** | 16 份 2027 年计划中，总需求人数最多的四份计划合计覆盖教育需求的目标为 **19.53%**，其余十二份为 **55.83%**。 | [教育援助目标](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/EducationGap/README.zh-CN.md) |
+| [科研诚信](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/README.zh-CN.md) · **1** | 次年才出现在所查导出表的 327 对论文和撤稿通知中，**321 份**通知已在前一年年底前被 Europe PMC 收录。 | [通知与引用](https://github.com/ArtificialZeng/Research-Integrity-Observatory/blob/main/studies/RetractionGap/README.zh-CN.md) |
 
 ### 按学科浏览
 
@@ -60,7 +80,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 生物学 | [AI-Biology-Lab](https://github.com/ArtificialZeng/AI-Biology-Lab) | 计算与数学生物学研究档案。 |
 | 化学 | [AI4Chemistry](https://github.com/ArtificialZeng/AI4Chemistry) | AI 辅助化学研究。 |
 | 地震 | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | 追踪震后七天内 USGS PAGER 损失估计的修订。 |
-| 天文学 | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | 比较近地天体的拍摄、飞掠与公报时间。 |
+| 天文学 | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | 近地天体飞掠、公报时间、火流星读数和系外行星质量。 |
 
 #### 历史资料
 
