@@ -97,8 +97,15 @@ The individual repositories document the status of each manuscript and the scope
 | Energy | [Nature-Energy-submission](https://github.com/ArtificialZeng/Nature-Energy-submission) | Energy research manuscript project. |
 | Water | [Nature-Water-submission](https://github.com/ArtificialZeng/Nature-Water-submission) | Water research manuscript project. |
 
-**Media coverage · AI4Math**  
+## 📄 Media coverage
+
+**AI and mathematics**
+
 [腾讯新闻 · 中文报道](https://news.qq.com/rain/a/20260929A05IPE00?id=20260929A05IPE00&path=a&app=news&suid=&redirect_pc=1) · [KuCoin · English coverage](https://www.kucoin.com/news/flash/ai-system-produces-453-math-research-manuscripts-including-6-ai-proposed-conjectures?lang=en_US)
+
+**Historical archives** · [AI Era on Tencent News (中文)](https://news.qq.com/rain/a/20261013A0D0B900) · [36Kr (English)](https://eu.36kr.com/en/p/4025071599341700)
+
+**Riemann hypothesis** · [Lexical on YouTube, 6 min 3 sec](https://www.youtube.com/watch?v=tuFLvWqGaKo)
 
 > For manuscript status, conjectures, partial results and verification scope, see the individual repositories.
 
@@ -108,9 +115,10 @@ The individual repositories document the status of each manuscript and the scope
 
 | Venue | Selected paper | Focus |
 | --- | --- | --- |
-| **ICML** | [Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:ufrVoPGSRksC) | Multi-layer reinforcement learning for reasoning and self-correction. |
+| **CoRL** | [Water-Filling Allocation and Phase Transitions in Action-Conditioned Multimodal Information Bottlenecks](https://openreview.net/forum?id=334wtBsPIG#discussion) | Robotic manipulation. |
+| **ICML** | [Multi-Layer GRPO: Enhancing Reasoning and Self-Correction in Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:ufrVoPGSRksC) · [Conference page](https://icml.cc/virtual/2025/50466) | Multi-layer reinforcement learning for reasoning and self-correction. |
 | **EMNLP** | [Differentiable Geometric Alignment for LLM Spatial Reasoning: Training-Time Symbolic Constraints, Solver-Free Inference](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:bEWYMUwI8FkC) | Training-time symbolic constraints with solver-free inference. |
-| **NeurIPS (NIPS)** | [Reducing Credit Assignment Variance via Counterfactual Reasoning Paths](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:-f6ydRqryjwC) | Counterfactual reasoning paths for credit assignment. |
+| **NeurIPS (NIPS)** | [Reducing Credit Assignment Variance via Counterfactual Reasoning Paths](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:-f6ydRqryjwC) · [Conference page](https://neurips.cc/virtual/2026/loc/sydney/poster/150771) | Counterfactual reasoning paths for credit assignment. |
 
 ---
 
