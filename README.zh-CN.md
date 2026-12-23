@@ -21,7 +21,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ### 公开数据研究
 
-**10 个学科，65 个研究专题** · 点击学科进入合集，点击专题查看数据、方法与局限。部分专题使用相同资料。
+**10 个学科，66 个研究专题** · 点击学科进入合集，点击专题查看数据、方法与局限。部分专题使用相同资料。
 
 [**逐条浏览本辑 103 条研究记录**](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · [双语清单 CSV](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/records.csv)
 
@@ -49,7 +49,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 | 学科 | 代表性发现 | 研究专题 |
 | --- | --- | --- |
-| [天文学](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.zh-CN.md) · **5** | 半径查表值与旧公式质量的相对误差在 10% 内的有 **50/50**。对照同一批行星的后续论文数值，只剩 **5/50**。 | [系外行星质量](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/PlanetReplay/README.zh-CN.md)<br>**日月天象**　[日全食路径](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Totality/README.zh-CN.md) · [日出地理](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Sunrise/README.zh-CN.md) · [月亮与住址](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Moon/README.zh-CN.md) · [月全食与地平线](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/FourHorizons/README.zh-CN.md) |
+| [天文学](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.zh-CN.md) · **6** | 半径查表值与旧公式质量的相对误差在 10% 内的有 **50/50**。对照同一批行星的后续论文数值，只剩 **5/50**。 | [系外行星质量](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/PlanetReplay/README.zh-CN.md) · [3I/ATLAS 彗核反冲与半径](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/AtlasRecoil/README.zh-CN.md)<br>**日月天象**　[日全食路径](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Totality/README.zh-CN.md) · [日出地理](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Sunrise/README.zh-CN.md) · [月亮与住址](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Moon/README.zh-CN.md) · [月全食与地平线](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/FourHorizons/README.zh-CN.md) |
 | [卫星与再入](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.zh-CN.md) · **6** | 固定 53 个日期，以后期快照的 136 条载荷记录为参照，同日快照按编号和日期匹配 **4 条**，七天后匹配 **134 条**。快照时刻不一。 | [穿越 400 公里](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.zh-CN.md) · [再入目录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/ReturnLedger/README.zh-CN.md)<br>[PDF](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/report.zh-CN.pdf) · [606 条记录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/results/crossings.csv)<br>**目录日期**　[再入时间窗](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/ReentryWindows/README.zh-CN.md) · [逐日衰减月历](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/DecayCalendar/README.zh-CN.md) · [历年载荷记录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/PayloadHistory/README.zh-CN.md) · [空间站双目录](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/StationDates/README.zh-CN.md) |
 
 #### 人道援助与科研诚信
@@ -90,7 +90,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 生物学 | [AI-Biology-Lab](https://github.com/ArtificialZeng/AI-Biology-Lab) | 计算与数学生物学研究档案。 |
 | 化学 | [AI4Chemistry](https://github.com/ArtificialZeng/AI4Chemistry) | AI 辅助化学研究。 |
 | 地震 | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | 追踪震后七天内 USGS PAGER 损失估计的修订。 |
-| 天文学 | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | 近地飞掠、火流星、系外行星与日月天象几何。 |
+| 天文学 | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | 近地飞掠、火流星、星际彗星、系外行星与日月天象几何。 |
 
 #### 历史资料
 

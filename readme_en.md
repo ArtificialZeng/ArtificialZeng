@@ -21,7 +21,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ### Public data studies
 
-**65 studies in 10 fields** · Open a field for its collection or follow a study for data, methods and limits. Several studies use the same sources.
+**66 studies in 10 fields** · Open a field for its collection or follow a study for data, methods and limits. Several studies use the same sources.
 
 [**Explore all 103 records in this collection**](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · [Bilingual CSV](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/records.csv)
 
@@ -49,7 +49,7 @@ The collection groups 70 public data records into 18 new studies and an extensio
 
 | Field | One finding | Explore the studies |
 | --- | --- | --- |
-| [Astronomy](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.md) · **5** | A radius lookup came within 10% of **50 of 50** earlier formula masses and **5 of 50** later literature values for the same planets. | [Exoplanet masses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/PlanetReplay/README.md)<br>**Sun and Moon**　[Solar eclipses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Totality/README.md) · [Sunrise geography](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Sunrise/README.md) · [Moon over homes](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Moon/README.md) · [Lunar eclipses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/FourHorizons/README.md) |
+| [Astronomy](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.md) · **6** | A radius lookup came within 10% of **50 of 50** earlier formula masses and **5 of 50** later literature values for the same planets. | [Exoplanet masses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/PlanetReplay/README.md) · [3I/ATLAS recoil and radius](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/AtlasRecoil/README.md)<br>**Sun and Moon**　[Solar eclipses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Totality/README.md) · [Sunrise geography](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Sunrise/README.md) · [Moon over homes](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/Moon/README.md) · [Lunar eclipses](https://github.com/ArtificialZeng/FlybyClocks/blob/main/studies/FourHorizons/README.md) |
 | [Satellites and reentry](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.md) · **6** | For 53 fixed dates, **4 of 136** payload records in the reference archive matched on the same date and **134** matched seven days later. Snapshot times vary. | [400 km crossings](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/README.md) · [Reentry catalog](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/ReturnLedger/README.md)<br>[PDF](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/report.pdf) · [606 crossings](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/results/crossings.csv)<br>**Catalog dates**　[Reentry windows](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/ReentryWindows/README.md) · [Decay calendar](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/DecayCalendar/README.md) · [Payload history](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/PayloadHistory/README.md) · [ISS dates](https://github.com/ArtificialZeng/StarlinkDescent/blob/main/studies/StationDates/README.md) |
 
 #### Humanitarian response and research integrity
@@ -90,7 +90,7 @@ The individual repositories document the status of each manuscript and the scope
 | Biology | [AI-Biology-Lab](https://github.com/ArtificialZeng/AI-Biology-Lab) | An archive of computational and mathematical biology studies. |
 | Chemistry | [AI4Chemistry](https://github.com/ArtificialZeng/AI4Chemistry) | AI-assisted chemistry research. |
 | Earthquakes | [QuakeRevisions](https://github.com/ArtificialZeng/QuakeRevisions) | How USGS PAGER loss estimates change in the first seven days. |
-| Astronomy | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | Near-Earth flybys, fireballs, exoplanets and the geometry of the Sun and Moon. |
+| Astronomy | [FlybyClocks](https://github.com/ArtificialZeng/FlybyClocks) | Near-Earth flybys, fireballs, interstellar comets, exoplanets and the geometry of the Sun and Moon. |
 
 #### Historical sources
 
