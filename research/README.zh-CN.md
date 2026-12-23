@@ -1,18 +1,22 @@
-# 研究索引 · 103 条记录
+# 研究索引 · 109 条记录
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](../README.zh-CN.md) · [双语清单 CSV](records.csv)
 
-**19 个公开数据专题包含 70 条记录，7 个数学专题包含 33 条记录。** 原编号保持不变，后续补充、适用条件和未通过的检验分别保留。
+**25 个公开数据专题包含 76 条记录，7 个数学专题包含 33 条记录。** 原编号保持不变，后续补充、适用条件和未通过的检验分别保留。
 
 点击学科进入分组，再点击研究问题查看结论、适用边界和配套材料。索引收录 AI 辅助研究的已有结果，归档时未独立复算。
+
+**第 104 至 109 条**　[苏丹的 67% 与 12%](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.zh-CN.md#r104) · [Meta 资本货物](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.zh-CN.md#r105) · [逐月气温门槛](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.zh-CN.md#r106) · [微软两套排放总量](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.zh-CN.md#r107) · [南极冬季海冰](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.zh-CN.md#r108) · [两份专利榜单](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.zh-CN.md#r109)
 
 | 学科 | 专题 | 记录 |
 | --- | ---: | ---: |
 | [人口学](#field-population-observatory) | 2 | 4 |
-| [气候、海洋与能源](#field-climate-energy-observatory) | 8 | 33 |
+| [气候、海洋与能源](#field-climate-energy-observatory) | 12 | 37 |
 | [天文学](#field-flybyclocks) | 4 | 15 |
 | [卫星与再入](#field-starlinkdescent) | 4 | 16 |
 | [自然史](#field-natural-history-observatory) | 1 | 2 |
+| [人道援助](#field-humanitarian-observatory) | 1 | 1 |
+| [专利与创新](#field-patent-observatory) | 1 | 1 |
 | [离散数学](#field-ai-has-taste) | 7 | 33 |
 
 <a id="field-population-observatory"></a>
@@ -110,6 +114,30 @@
 | 101 | [Google 两版报告怎样改变了六年历史排放总量？](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/GoogleRevisions/README.zh-CN.md#r101) | 按温室气体核算体系口径，Google 2019 至 2024 年各年总排放均上调，六年修订数合计增加 383.08 万公吨二氧化碳当量。范围三的上调超过运营排放的下调。 |
 | 102 | [为什么 Google 同一段历史排放记录，在两版年报中一降一升？](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/GoogleRevisions/README.zh-CN.md#r102) | Gemini 汇集五版年报。按 2023 年版表内的 2019 和 2022 年总量直接比较，表面下降 18.71%。旧表跨年方法不同。2024 年版追溯调整后，同期变为增长 30.46%。 |
 
+### [Meta 资本货物排放与五年碳移除量](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 105 | [Meta 资本货物](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.zh-CN.md#r105) | Meta 资本货物排放从 2024 年到 2025 年的增量相当于 2021 至 2025 年累计已应用碳移除信用的 9.09 倍。 |
+
+### [连续 69 个月超过二十世纪同月最高温度距平](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 106 | [逐月气温门槛](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.zh-CN.md#r106) | 在归档的 GISTEMP 镜像中，2021 年 3 月至 2026 年 11 月，全球平均地表温度距平逐月高于 1901 至 2000 年同月最高值。 |
+
+### [微软两张排放表为何给出相反的同比方向](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 107 | [微软两套排放总量](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.zh-CN.md#r107) | 微软两种核算口径在 2022 和 2024 财年给出相反的同比方向，2025 财年都上升超过 25%。 |
+
+### [从二月到九月看南极海冰范围](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 108 | [南极冬季海冰](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.zh-CN.md#r108) | 2023 至 2026 年连续四个 9 月的南极海冰月均范围都低于 1979 至 2022 年 9 月的最低值 1,768.3 万平方公里。2026 年为 1,732.2 万平方公里。 |
+
 <a id="field-flybyclocks"></a>
 
 ## [天文学](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.zh-CN.md)
@@ -199,6 +227,26 @@
 | ---: | --- | --- |
 | 056 | [哪些物种直到最后一次有记录的采集或目击之后才被命名？](https://github.com/ArtificialZeng/Natural-History-Observatory/blob/main/studies/SpecimenDates/README.zh-CN.md#r056) | 萨摩亚一只狐蝠从 1856 年采集到 2009 年正式命名，相隔约 153 年。另有斯里兰卡灌木蛙和澳大利亚豚足袋狸的记录。 |
 | 057 | [萨摩亚的两种狐蝠为什么长期没有被单独命名？](https://github.com/ArtificialZeng/Natural-History-Observatory/blob/main/studies/SpecimenDates/README.zh-CN.md#r057) | 一件标本长期未被识别，另一件被归入已知物种。论文和目录对遗失的是皮张还是头骨可能存在分歧。 |
+
+<a id="field-humanitarian-observatory"></a>
+
+## [人道援助](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/README.zh-CN.md)
+
+### [苏丹粮食危机预测中的两个分母](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 104 | [苏丹的 67% 与 12%](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.zh-CN.md#r104) | 苏丹有预测的地区在 2026 年 6 至 9 月预计有 5,574,078 人处于 IPC 阶段 3 及以上，占当地人口的 67%。国家级表格以全国人口为分母，列为 12%。 |
+
+<a id="field-patent-observatory"></a>
+
+## [专利与创新](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/README.zh-CN.md)
+
+### [谁在海外专利家族榜上居首？](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.zh-CN.md)
+
+| 编号 | 问题 | 主要发现 |
+| ---: | --- | --- |
+| 109 | [两份专利榜单](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.zh-CN.md#r109) | 世界知识产权组织 2020 至 2022 年的两份前十榜单有五家申请人重合。按使用 PCT 的海外专利家族数，华为第一。按全部海外家族数，三星电子第一。 |
 
 <a id="field-ai-has-taste"></a>
 
