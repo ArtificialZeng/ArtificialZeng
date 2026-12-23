@@ -1,18 +1,22 @@
-# Research index · 103 records
+# Research index · 109 records
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](../README.md) · [Bilingual CSV](records.csv)
 
-**70 public data records in 19 studies** and **33 mathematics records in 7 studies**. A record may refine an earlier result, describe a limitation or preserve a failed test. Numbers match the original register.
+**76 public data records in 25 studies** and **33 mathematics records in 7 studies**. A record may refine an earlier result, describe a limitation or preserve a failed test. Numbers match the original register.
 
 Choose a field, then open a record for the finding, its limits and the supporting files. Results come from AI-assisted work and have not been recalculated for this index.
+
+**Records 104–109**　[Sudan’s 67% and 12%](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.md#r104) · [Meta’s capital goods](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.md#r105) · [Monthly temperature thresholds](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.md#r106) · [Microsoft’s two totals](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.md#r107) · [Antarctic winter extent](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.md#r108) · [Two patent rankings](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.md#r109)
 
 | Field | Studies | Records |
 | --- | ---: | ---: |
 | [Population and demography](#field-population-observatory) | 2 | 4 |
-| [Climate, oceans and energy](#field-climate-energy-observatory) | 8 | 33 |
+| [Climate, oceans and energy](#field-climate-energy-observatory) | 12 | 37 |
 | [Astronomy](#field-flybyclocks) | 4 | 15 |
 | [Satellites and reentry](#field-starlinkdescent) | 4 | 16 |
 | [Natural history](#field-natural-history-observatory) | 1 | 2 |
+| [Humanitarian assistance](#field-humanitarian-observatory) | 1 | 1 |
+| [Patents and innovation](#field-patent-observatory) | 1 | 1 |
 | [Discrete mathematics](#field-ai-has-taste) | 7 | 33 |
 
 <a id="field-population-observatory"></a>
@@ -110,6 +114,30 @@ Choose a field, then open a record for the finding, its limits and the supportin
 | 101 | [Revising six years](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/GoogleRevisions/README.md#r101) | Google revised annual GHG Protocol totals upward for every year of 2019–24. The six revisions added 3.8308 million tCO₂e in aggregate as higher Scope 3 estimates outweighed operational reductions. |
 | 102 | [The same endpoints in successive editions](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/GoogleRevisions/README.md#r102) | Reading 2019 and 2022 directly from Google’s 2023 report gives an apparent 18.71% decline. The 2024 edition restated the same interval as a 30.46% increase. |
 
+### [Meta’s capital goods emissions and five years of carbon removals](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 105 | [Meta’s capital goods](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MetaCapitalGoods/README.md#r105) | The 2024–25 increase in Meta’s capital goods emissions was 9.09 times the removal credits the company applied across 2021–25. |
+
+### [Global temperature anomalies exceeded twentieth-century monthly highs for 69 months](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 106 | [Monthly temperature thresholds](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MonthlyThreshold/README.md#r106) | In the archived GISTEMP mirror, every month from March 2021 to November 2026 exceeded the highest global anomaly for that calendar month in 1901–2000. |
+
+### [Why Microsoft’s two emissions tables show opposite trends in two fiscal years](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 107 | [Microsoft’s two totals](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/MicrosoftTotals/README.md#r107) | Microsoft’s two accounting methods gave opposite annual changes in FY2022 and FY2024. Both showed growth above 25% in FY2025. |
+
+### [Antarctic sea ice from February to September](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 108 | [Antarctic winter extent](https://github.com/ArtificialZeng/Climate-Energy-Observatory/blob/main/studies/AntarcticSeasons/README.md#r108) | All four September means in 2023–26 fell below the 1979–2022 September minimum of 17.683 million km². In 2026 the mean was 17.322 million km². |
+
 <a id="field-flybyclocks"></a>
 
 ## [Astronomy](https://github.com/ArtificialZeng/FlybyClocks/blob/main/README.md)
@@ -199,6 +227,26 @@ Choose a field, then open a record for the finding, its limits and the supportin
 | ---: | --- | --- |
 | 056 | [How long did specimens wait for a name?](https://github.com/ArtificialZeng/Natural-History-Observatory/blob/main/studies/SpecimenDates/README.md#r056) | A Samoan flying fox collected in 1856 was formally described in 2009, about 153 years later. The case series also covers Sri Lankan frogs and an Australian bandicoot. |
 | 057 | [Two Samoan flying foxes](https://github.com/ArtificialZeng/Natural-History-Observatory/blob/main/studies/SpecimenDates/README.md#r057) | The account distinguishes a specimen left unrecognized from material assigned to a known species. Both species received formal descriptions in 2009. |
+
+<a id="field-humanitarian-observatory"></a>
+
+## [Humanitarian assistance](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/README.md)
+
+### [Sudan’s food crisis forecast had two denominators](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 104 | [Sudan’s 67% and 12%](https://github.com/ArtificialZeng/Humanitarian-Observatory/blob/main/studies/SudanForecast/README.md#r104) | The June–September 2026 projection of 5,574,078 people in IPC Phase 3 or above appears as 67% of the population in the covered areas and 12% against a national population figure. |
+
+<a id="field-patent-observatory"></a>
+
+## [Patents and innovation](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/README.md)
+
+### [Who leads in foreign-oriented patent families?](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.md)
+
+| ID | Record | Finding |
+| ---: | --- | --- |
+| 109 | [Two patent rankings](https://github.com/ArtificialZeng/Patent-Observatory/blob/main/studies/ForeignFamilies/README.md#r109) | Five applicants appear in both WIPO top tens for 2020–22. Huawei led among families using the PCT route, while Samsung Electronics led across all routes. |
 
 <a id="field-ai-has-taste"></a>
 
