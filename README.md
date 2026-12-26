@@ -18,6 +18,10 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 ---
 
 ## 🔬 AI4Science
+### JEPA math
+
+| --- | --- | --- |
+| [JEPA-Foundations](https://github.com/ArtificialZeng/JEPA-Foundations) · **** | JEPA math| |
 
 ### Public data studies
 
