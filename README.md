@@ -17,7 +17,13 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ---
 ## 🔬 具身智能
-[KineTape](https://github.com/ArtificialZeng/KineTape) 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
+
+### Robotics collection
+
+| Project | Research question and results |
+| --- | --- |
+| [**PenRehearsal**](https://github.com/ArtificialZeng/PenRehearsal) · [Replay](https://raw.githubusercontent.com/ArtificialZeng/PenRehearsal/main/replay.mp4) | Can a hand catch and spin a pen for a minute after one look? A training-free, 105-line Python planner extends Jiayi Weng’s 365-byte policy. Passes rose from 111 to 114 on 128 public MuJoCo drops and from 222 to 241 on 256 additional drops. |
+| [**KineTape**](https://github.com/ArtificialZeng/KineTape) | Compare how interacting robots would respond to different actions before choosing a plan. |
 
 ### JEPA math
 

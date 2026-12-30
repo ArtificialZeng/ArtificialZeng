@@ -18,7 +18,13 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 ---
 
 ## 🔬 具身智能
-[KineTape](https://github.com/ArtificialZeng/KineTape) 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
+
+### 机器人专辑
+
+| 项目 | 研究问题与结果 |
+| --- | --- |
+| [**PenRehearsal**](https://github.com/ArtificialZeng/PenRehearsal/blob/main/README.zh-CN.md) · [对照视频](https://raw.githubusercontent.com/ArtificialZeng/PenRehearsal/main/replay.mp4) | 灵巧手只看一眼，能接住笔并转满一分钟吗？在翁家翌的 365 字节程序上加 105 行 Python，零训练预演。MuJoCo 公开组通过数从 111 增至 114（共 128 次），追加组从 222 增至 241（共 256 次）。 |
+| [**KineTape**](https://github.com/ArtificialZeng/KineTape) | 让机器人在行动前比较多种未来。 |
 
 ### JEPA 数学基础
 
