@@ -17,8 +17,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ---
 ## 🔬 具身智能
-KineTape 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
-## 🔬 AI4Science
+[KineTape](https://github.com/ArtificialZeng/KineTape) 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
 
 ### JEPA math
 
@@ -31,6 +30,9 @@ KineTape 让机器人在行动前比较多种未来 https://github.com/Artificia
 | What does it cost to retain task information under noise? | [V · Cost of a decision](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPARateDistortion/manuscript.pdf) · [VI · Information capacity](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPACapacity/manuscript.pdf) |
 | How does access to the full training batch change what the model learns? | [III · Decision sufficiency](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPALimitsV3/manuscript.pdf) · [IV · Batch coupling](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPABatchBoundary/manuscript.pdf) |
 | Which coordinates does prediction identify, and what can a linear model read out? | [I · Coordinate ambiguity](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase/manuscript.pdf) · [II · Finite readouts](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase2/extension.pdf) |
+## 🔬 AI4Science
+
+
 ### KV-Cache-Foundations
 https://github.com/ArtificialZeng/KV-Cache-Foundations
 
