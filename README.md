@@ -13,18 +13,23 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 **Selected papers**　[CoRL](https://openreview.net/forum?id=334wtBsPIG#discussion) · [ICML](https://icml.cc/virtual/2025/50466) · [EMNLP](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:bEWYMUwI8FkC) · [NeurIPS](https://neurips.cc/virtual/2026/loc/sydney/poster/150771)
 
+[Robotics](#robotics-collection) · [AI systems and behavior](#ai-systems-and-behavior) · [Mathematics, physics and computing](#mathematics-physics-and-computing) · [Public data studies](#public-data-studies)
+
 </div>
 
 ---
-## 🔬 具身智能
+
+## 🔬 Embodied AI
 
 ### Robotics collection
 
 | Project | Research question and results |
 | --- | --- |
-| [**ReLink**](https://github.com/ArtificialZeng/ReLink) / [Replay](https://raw.githubusercontent.com/ArtificialZeng/ReLink/main/media/bridge.mp4) | Can two simulated arms share a calibration? With 12 shared command transforms, three Fetch probes per transform restored 591/600 Sawyer trials across 50 scripted Meta-World tasks, up from 22/600 without correction. |
+| [**ReLink**](https://github.com/ArtificialZeng/ReLink) · [Replay](https://raw.githubusercontent.com/ArtificialZeng/ReLink/main/media/bridge.mp4) | Can two simulated arms share a calibration? For each of 12 shared command transforms, Fetch made three probes and Sawyer reused the calibration. Across 50 scripted Meta-World tasks, Sawyer succeeded in 591 of 600 trials, up from 22 without correction. |
 | [**PenRehearsal**](https://github.com/ArtificialZeng/PenRehearsal) · [Replay](https://raw.githubusercontent.com/ArtificialZeng/PenRehearsal/main/replay.mp4) | Can a hand catch and spin a pen for a minute after one look? A training-free, 105-line Python planner extends Jiayi Weng’s 365-byte policy. Passes rose from 111 to 114 on 128 public MuJoCo drops and from 222 to 241 on 256 additional drops. |
 | [**KineTape**](https://github.com/ArtificialZeng/KineTape) | Compare how interacting robots would respond to different actions before choosing a plan. |
+
+## 🔬 AI4Science
 
 ### JEPA math
 
@@ -37,11 +42,10 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | What does it cost to retain task information under noise? | [V · Cost of a decision](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPARateDistortion/manuscript.pdf) · [VI · Information capacity](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPACapacity/manuscript.pdf) |
 | How does access to the full training batch change what the model learns? | [III · Decision sufficiency](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPALimitsV3/manuscript.pdf) · [IV · Batch coupling](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPABatchBoundary/manuscript.pdf) |
 | Which coordinates does prediction identify, and what can a linear model read out? | [I · Coordinate ambiguity](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase/manuscript.pdf) · [II · Finite readouts](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase2/extension.pdf) |
-## 🔬 AI4Science
-
 
 ### KV-Cache-Foundations
-https://github.com/ArtificialZeng/KV-Cache-Foundations
+
+[KV-Cache-Foundations](https://github.com/ArtificialZeng/KV-Cache-Foundations) studies how causal attention stores and retrieves past information, and how sharing and updating the cache across layers affects accuracy and data movement.
 
 ### Public data studies
 
@@ -185,6 +189,8 @@ The individual repositories document the status of each manuscript and the scope
 | World models | [JEPA-Foundations](https://github.com/ArtificialZeng/JEPA-Foundations) | Ten manuscripts on identifiability, observation access and information for decisions. |
 | Weight updates | [bootstrap-rsi](https://github.com/ArtificialZeng/bootstrap-rsi) | Tests the limits of training-free weight rewriting on dense and mixture-of-experts models. |
 | Infrastructure | [AI-Infra](https://github.com/ArtificialZeng/AI-Infra) | GPU, TPU and NPU optimization across hardware platforms. |
+| Logic synthesis | [LoopForge](https://github.com/ArtificialZeng/LoopForge/blob/main/README.en.md) · [Proof](https://github.com/ArtificialZeng/LoopForge/blob/main/forge6/PROOF.md) | Three circuit families with fixed encoders require minimum libraries of 222, 214 and 194 rewrite rules. Across [36 designs](https://github.com/ArtificialZeng/LoopForge/blob/main/forge6/results/measurements.csv), 24 used fewer lookup tables and eight had greater logic depth. |
+| One-shot recognition | [InkMatch](https://github.com/ArtificialZeng/InkMatch) | With one exemplar per character, Pocket matched 1,660 of [1,880 fresh test queries](https://github.com/ArtificialZeng/InkMatch/blob/main/evidence/pocket/fresh.csv). Its 16 scoring coefficients occupy eight bytes, excluding code and exemplars. |
 | Model behavior | [ai-can-feel](https://github.com/ArtificialZeng/ai-can-feel) | Experiments on AI and affect. |
 
 #### Mathematics, physics and computing
@@ -192,7 +198,7 @@ The individual repositories document the status of each manuscript and the scope
 | Area | Project | Focus |
 | --- | --- | --- |
 | Mathematics | [AI Has Taste](https://github.com/ArtificialZeng/AI-Has-Taste) | The archive lists **461 manuscripts** including proofs, counterexamples, partial results and conjectures. [7 discrete mathematics studies with 33 records](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-has-taste). |
-| Research questions | [The-Next-Riemann](https://github.com/ArtificialZeng/The-Next-Riemann) | Studies questions proposed by AI systems and how to evaluate them. |
+| Research questions | [The-Next-Riemann](https://github.com/ArtificialZeng/The-Next-Riemann) | Studies AI-generated research questions. Lean work covers [Extended Frege completeness](https://github.com/ArtificialZeng/The-Next-Riemann/pull/69), [formula encoding](https://github.com/ArtificialZeng/The-Next-Riemann/pull/70), [machine composition](https://github.com/ArtificialZeng/The-Next-Riemann/pull/71) and [parts of a Hilbert proof checker](https://github.com/ArtificialZeng/The-Next-Riemann/pull/72). The Extended Frege lower bound remains open. |
 | Formal verification | [4D-topological-Poincare-lean](https://github.com/ArtificialZeng/4D-topological-Poincare-lean) | A Lean 4 formalization of Freedman’s four-dimensional topological Poincaré theorem. |
 | Proof review | [Riemann-hypothesis-Auditing](https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing) | Examination of proposed arguments about the Riemann hypothesis. |
 | Physics | [PROMETHEUS](https://github.com/ArtificialZeng/PROMETHEUS) | **96 indexed studies** and **99 preserved PDFs**, including three historical versions. |
@@ -224,7 +230,8 @@ The individual repositories document the status of each manuscript and the scope
 | Water | [Nature-Water-submission](https://github.com/ArtificialZeng/Nature-Water-submission) | Water research manuscript project. |
 
 ## 📄 3D-Reconstructions
-| 3D-Reconstructions | [3D-Reconstructions](https://github.com/ArtificialZeng/Blender-3D-Reconstructions) | 3D-Reconstructions. |
+
+[Blender 3D Reconstructions](https://github.com/ArtificialZeng/Blender-3D-Reconstructions) pairs editable scenes with notes on how each model was built. [English guide](https://github.com/ArtificialZeng/Blender-3D-Reconstructions/blob/main/README.en.md).
 
 ## 📄 Media coverage
 

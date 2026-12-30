@@ -13,6 +13,8 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 **代表论文**　[CoRL](https://openreview.net/forum?id=334wtBsPIG#discussion) · [ICML](https://icml.cc/virtual/2025/50466) · [EMNLP](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=uukwLqsAAAAJ&citation_for_view=uukwLqsAAAAJ:bEWYMUwI8FkC) · [NeurIPS](https://neurips.cc/virtual/2026/loc/sydney/poster/150771)
 
+[机器人专辑](#机器人专辑) · [AI 系统与行为](#ai-系统与行为) · [数学、物理与计算](#数学物理与计算) · [公开数据研究](#公开数据研究)
+
 </div>
 
 ---
@@ -23,8 +25,11 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 | 项目 | 研究问题与结果 |
 | --- | --- |
+| [**ReLink**](https://github.com/ArtificialZeng/ReLink/blob/main/README.zh-CN.md) · [跨机器人回放](https://raw.githubusercontent.com/ArtificialZeng/ReLink/main/media/bridge.mp4) | 两台仿真机械臂能共用校准参数吗？对 12 组共享的指令变换，Fetch 每组探测 3 次，Sawyer 复用校准结果。在 50 项 Meta-World 脚本任务中，成功次数从未校正时的 22/600 增至 591/600。 |
 | [**PenRehearsal**](https://github.com/ArtificialZeng/PenRehearsal/blob/main/README.zh-CN.md) · [对照视频](https://raw.githubusercontent.com/ArtificialZeng/PenRehearsal/main/replay.mp4) | 灵巧手只看一眼，能接住笔并转满一分钟吗？在翁家翌的 365 字节程序上加 105 行 Python，零训练预演。MuJoCo 公开组通过数从 111 增至 114（共 128 次），追加组从 222 增至 241（共 256 次）。 |
 | [**KineTape**](https://github.com/ArtificialZeng/KineTape) | 让机器人在行动前比较多种未来。 |
+
+## 🔬 AI4Science
 
 ### JEPA 数学基础
 
@@ -38,10 +43,9 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 训练时能否访问整个批次，会改变模型学到的信息吗？ | [III · 决策充分性](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPALimitsV3/研究结论.md) · [IV · 批次耦合](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPABatchBoundary/研究结论.md) |
 | 哪些坐标能从预测中确定，哪些信息能从表示中读出？ | [I · 坐标歧义](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase/manuscript.pdf) · [II · 有限维读出](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase2/extension.pdf) |
 
+### KV-Cache-Foundations
 
-## 🔬 AI4Science
-
-
+[KV 缓存的数学基础](https://github.com/ArtificialZeng/KV-Cache-Foundations/blob/main/README.zh-CN.md) 研究因果注意力如何保留和读取历史信息，以及跨层共享和更新缓存会怎样影响读取精度与数据传输量。
 
 ### 公开数据研究
 
@@ -185,6 +189,8 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 世界模型 | [JEPA-Foundations](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/README.zh-CN.md) | 10 篇理论手稿，涵盖可辨识性、观测范围与决策信息。 |
 | 权重更新 | [bootstrap-rsi](https://github.com/ArtificialZeng/bootstrap-rsi) | 检验稠密模型和混合专家模型中免训练权重改写的局限。 |
 | 基础设施 | [AI-Infra](https://github.com/ArtificialZeng/AI-Infra) | GPU、TPU 和 NPU 跨平台优化。 |
+| 逻辑综合 | [LoopForge](https://github.com/ArtificialZeng/LoopForge) · [最小性证明](https://github.com/ArtificialZeng/LoopForge/blob/main/forge6/PROOF.md) | 三类固定编码电路的最小改写规则库分别需要 222、214、194 条规则。在 36 个设计中，24 个的查找表数量减少，8 个的逻辑深度增加。[逐项数据](https://github.com/ArtificialZeng/LoopForge/blob/main/forge6/results/measurements.csv) |
+| 单样本识别 | [InkMatch](https://github.com/ArtificialZeng/InkMatch/blob/main/README.zh-CN.md) | 每类只给一个范字，Pocket 在 [1,880 道新留出题](https://github.com/ArtificialZeng/InkMatch/blob/main/evidence/pocket/fresh.csv)中答对 1,660 道。8 字节仅计 16 个评分系数，程序和范字另计。 |
 | 模型行为 | [ai-can-feel](https://github.com/ArtificialZeng/ai-can-feel) | 人工智能与感知研究。 |
 
 #### 数学、物理与计算
@@ -192,7 +198,7 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 方向 | 项目 | 研究内容 |
 | --- | --- | --- |
 | 数学 | [AI Has Taste](https://github.com/ArtificialZeng/AI-Has-Taste) | 仓库收录 **461 篇手稿**，包含证明、反例、部分结果与猜想。[另列 7 个专题，共 33 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-has-taste)。 |
-| 自主选题 | [The-Next-Riemann](https://github.com/ArtificialZeng/The-Next-Riemann) | 研究 AI 提出的问题及其评价方法。 |
+| 自主选题 | [The-Next-Riemann](https://github.com/ArtificialZeng/The-Next-Riemann) | 研究 AI 提出的问题及其评价方法。Lean 形式化涵盖[扩展 Frege 系统的完备性](https://github.com/ArtificialZeng/The-Next-Riemann/pull/69)、[公式编码](https://github.com/ArtificialZeng/The-Next-Riemann/pull/70)、[机器组合](https://github.com/ArtificialZeng/The-Next-Riemann/pull/71)和 [Hilbert 证明检查的部分步骤](https://github.com/ArtificialZeng/The-Next-Riemann/pull/72)。扩展 Frege 证明长度的下界问题仍未解决。 |
 | 形式化验证 | [4D-topological-Poincare-lean](https://github.com/ArtificialZeng/4D-topological-Poincare-lean) | 用 Lean 4 形式化 Freedman 的四维拓扑庞加莱定理。 |
 | 证明审查 | [Riemann-hypothesis-Auditing](https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing) | 检查围绕黎曼猜想提出的证明思路。 |
 | 物理 | [PROMETHEUS](https://github.com/ArtificialZeng/PROMETHEUS) | **96 项研究**，保留 **99 份 PDF**，包括三份历史版本。 |
@@ -222,6 +228,10 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 方法 | [Nature-Methods-submission](https://github.com/ArtificialZeng/Nature-Methods-submission) | 计算分析方法手稿。 |
 | 能源 | [Nature-Energy-submission](https://github.com/ArtificialZeng/Nature-Energy-submission) | 能源研究手稿项目。 |
 | 水科学 | [Nature-Water-submission](https://github.com/ArtificialZeng/Nature-Water-submission) | 水科学研究手稿项目。 |
+
+## 📄 三维重建
+
+[Blender 三维重建作品集](https://github.com/ArtificialZeng/Blender-3D-Reconstructions) 收录可编辑的场景文件和建模过程说明。
 
 ## 📄 媒体报道
 [腾讯新闻 · 中文报道 AI找出数学反例推翻论文，作者确认！453篇手稿，AI开始自己出题了](https://news.qq.com/rain/a/20260929A05IPE00?id=20260929A05IPE00&path=a&app=news&suid=&redirect_pc=1) · [KuCoin · English coverage](https://www.kucoin.com/news/flash/ai-system-produces-453-math-research-manuscripts-including-6-ai-proposed-conjectures?lang=en_US) 
