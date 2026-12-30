@@ -17,7 +17,8 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 
 ---
 
-## 🔬 AI4Science
+## 🔬 具身智能
+[KineTape](https://github.com/ArtificialZeng/KineTape) 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
 
 ### JEPA 数学基础
 
@@ -30,6 +31,11 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 | 在噪声下保留任务信息，要付出多少预测代价？ | [V · 决策信息的代价](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPARateDistortion/研究结论.md) · [VI · 信息容量](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPACapacity/研究结论.md) |
 | 训练时能否访问整个批次，会改变模型学到的信息吗？ | [III · 决策充分性](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPALimitsV3/研究结论.md) · [IV · 批次耦合](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPABatchBoundary/研究结论.md) |
 | 哪些坐标能从预测中确定，哪些信息能从表示中读出？ | [I · 坐标歧义](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase/manuscript.pdf) · [II · 有限维读出](https://github.com/ArtificialZeng/JEPA-Foundations/blob/main/studies/JEPAPhase2/extension.pdf) |
+
+
+## 🔬 AI4Science
+
+
 
 ### 公开数据研究
 
