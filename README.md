@@ -16,7 +16,8 @@ AI4Science · LLM Reasoning · Reinforcement Learning · Open Source
 </div>
 
 ---
-
+## 🔬 具身智能
+KineTape 让机器人在行动前比较多种未来 https://github.com/ArtificialZeng/KineTape  
 ## 🔬 AI4Science
 
 ### JEPA math
